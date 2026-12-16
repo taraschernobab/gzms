@@ -1,13 +1,13 @@
 {
   "app": "griazemes",
   "name": "ГРЯЗЕМЕС",
-  "version": "1.4.5",
-  "versionCode": 29919170,
-  "apk": "griazemes-1.4.5.apk",
-  "size": 12373991,
-  "sha256": "587351735f2fc88b665b10626d4f02b9bd49b367379d62c23ea6ba681f1158a0",
-  "updatedAt": "2026-11-20T04:50:28.701Z",
-  "url": "https://gzms.ru/downloads/griazemes-1.4.5.apk",
-  "downloadUrl": "https://gzms.ru/downloads/griazemes-1.4.5.apk",
-  "notes": "1.4.5: правила контента без перечня запрещённых тем, форма жалобы и удаление данных. Обновления — через RuStore."
+  "version": "1.4.6",
+  "versionCode": 29945208,
+  "apk": "griazemes-1.4.6.apk",
+  "size": 12275031,
+  "sha256": "d0e71a705f87906c61844d05e9a360532c8938d4bafeafec8d94287c806bf2b7",
+  "updatedAt": "2026-12-08T06:49:04.077Z",
+  "url": "https://gzms.ru/downloads/griazemes-1.4.6.apk",
+  "downloadUrl": "https://gzms.ru/downloads/griazemes-1.4.6.apk",
+  "notes": "1.4.6: устойчивый старт без вечного сплэша и карта с резервным источником тайлов (OSM), если OpenTopoMap не ответил. Плюс правила контента, жалоба и удаление данных из 1.4.5."
 }
