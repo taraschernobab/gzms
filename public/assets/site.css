@@ -629,3 +629,21 @@ details[open] .faq-plus::after { transform: translate(-50%, -50%) rotate(0deg); 
     text-align: center; font-size: 0.7rem !important;
   }
 }
+
+/* Промо-строка «Связь 868» на главной */
+.mesh-banner-wrap { padding-top: clamp(1.2rem, 3vw, 2rem); }
+.mesh-banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 1.05rem 1.25rem; border: 1px solid var(--line); border-radius: 20px;
+  background: linear-gradient(120deg, rgba(200, 255, 61, 0.12), rgba(160, 106, 53, 0.1));
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.mesh-banner:hover { border-color: var(--lime); transform: translateY(-2px); }
+.mesh-banner__txt { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+.mesh-banner__txt strong { font-family: var(--font-display); font-size: clamp(0.98rem, 2vw, 1.2rem); line-height: 1.2; font-weight: 700; }
+.mesh-banner__txt span { color: var(--muted); font-size: 0.85rem; }
+.mesh-banner__go { flex: none; display: inline-flex; align-items: center; gap: 0.4rem; color: var(--lime); font-size: 0.82rem; font-weight: 800; white-space: nowrap; }
+.mesh-banner__go .icon { width: 16px; height: 16px; }
+@media (max-width: 600px) {
+  .mesh-banner { align-items: flex-start; flex-direction: column; gap: 0.6rem; }
+}

@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Связь 868 в ГРЯЗЕМЕСЕ: узлы на карте, чат и SOS по радио</title>
+  <meta name="description" content="Как в ГРЯЗЕМЕСЕ 1.5.0 включить «Связь 868»: кнопка со знаком 868 на карте, узлы, сообщения в канал и SOS через ноду 868 МГц и приложение Mesh868." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://gzms.ru/svyaz-868.html" />
+  <link rel="alternate" hreflang="ru-RU" href="https://gzms.ru/svyaz-868.html" />
+  <link rel="alternate" hreflang="x-default" href="https://gzms.ru/svyaz-868.html" />
+  <meta name="theme-color" content="#080b06" />
+  <link rel="icon" href="/assets/favicon.png" sizes="any" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="/assets/icon-192.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="preload" as="image" href="/images/svyaz-868-poster.webp" fetchpriority="high" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ГРЯЗЕМЕС" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Связь 868 в ГРЯЗЕМЕСЕ: узлы на карте, чат и SOS по радио" />
+  <meta property="og:description" content="В ГРЯЗЕМЕСЕ 1.5.0 появилась кнопка со знаком 868. Узлы на карте, сообщения в канал и SOS через ноду 868 МГц и Mesh868 — без сотовой сети." />
+  <meta property="og:url" content="https://gzms.ru/svyaz-868.html" />
+  <meta property="og:image" content="https://gzms.ru/images/svyaz-868-og.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ГРЯЗЕМЕС: джип, квадроцикл и мотоцикл в зимнем лесу, лаймовые дуги радиосигнала" />
+  <meta property="article:published_time" content="2026-12-17T12:00:00+03:00" />
+  <meta property="article:modified_time" content="2026-12-17T12:00:00+03:00" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Связь 868 в ГРЯЗЕМЕСЕ: узлы на карте, чат и SOS по радио" />
+  <meta name="twitter:description" content="Кнопка со знаком 868 на карте ГРЯЗЕМЕСА: узлы, сообщения в канал и SOS по радио через Mesh868 и ноду 868 МГц." />
+  <meta name="twitter:image" content="https://gzms.ru/images/svyaz-868-og.jpg" />
+
+  <link rel="stylesheet" href="/assets/site.css?v=20261217a" />
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://gzms.ru/#organization",
+        "name": "EgerLabs",
+        "url": "https://egerlabs.ru/",
+        "logo": { "@type": "ImageObject", "url": "https://gzms.ru/assets/icon-512.png" },
+        "sameAs": ["https://vk.ru/griazemes"],
+        "email": "hello@egerlabs.ru"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://gzms.ru/svyaz-868.html#article",
+        "headline": "Связь 868 в ГРЯЗЕМЕСЕ: узлы на карте, чат и SOS по радио",
+        "description": "В ГРЯЗЕМЕСЕ 1.5.0 появилась кнопка со знаком 868: узлы на карте, сообщения в канал и SOS через ноду 868 МГц и приложение Mesh868.",
+        "inLanguage": "ru-RU",
+        "datePublished": "2026-12-17T12:00:00+03:00",
+        "dateModified": "2026-12-17T12:00:00+03:00",
+        "image": [
+          "https://gzms.ru/images/svyaz-868-og.jpg",
+          "https://gzms.ru/images/svyaz-868-poster.webp"
+        ],
+        "author": { "@id": "https://gzms.ru/#organization" },
+        "publisher": { "@id": "https://gzms.ru/#organization" },
+        "mainEntityOfPage": { "@id": "https://gzms.ru/svyaz-868.html" },
+        "about": {
+          "@type": "SoftwareApplication",
+          "name": "ГРЯЗЕМЕС",
+          "softwareVersion": "1.5.0",
+          "applicationCategory": "TravelApplication",
+          "operatingSystem": "Android 8.0+"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://gzms.ru/svyaz-868.html#crumbs",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "ГРЯЗЕМЕС", "item": "https://gzms.ru/" },
+          { "@type": "ListItem", "position": 2, "name": "Связь 868", "item": "https://gzms.ru/svyaz-868.html" }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://gzms.ru/svyaz-868.html#howto",
+        "name": "Как включить «Связь 868» в ГРЯЗЕМЕСЕ",
+        "description": "Пять шагов, чтобы подключить к ГРЯЗЕМЕСУ ноду 868 МГц через приложение Mesh868.",
+        "tool": [
+          { "@type": "HowToTool", "name": "Смартфон Android" },
+          { "@type": "HowToTool", "name": "Приложение ГРЯЗЕМЕС 1.5.0+" },
+          { "@type": "HowToTool", "name": "Приложение Mesh868 1.1.0+" },
+          { "@type": "HowToTool", "name": "Нода 868 МГц" }
+        ],
+        "step": [
+          { "@type": "HowToStep", "position": 1, "name": "Установите Mesh868", "text": "Установите Mesh868 1.1.0 или новее на тот же телефон." },
+          { "@type": "HowToStep", "position": 2, "name": "Подключите ноду", "text": "Подключите ноду к Mesh868 по Bluetooth и проверьте, что приложение её видит. Каналы и регион настройте в Mesh868 как обычно." },
+          { "@type": "HowToStep", "position": 3, "name": "Нажмите кнопку 868", "text": "Откройте ГРЯЗЕМЕС и нажмите на карте кнопку-логотип 868 в правом столбце инструментов." },
+          { "@type": "HowToStep", "position": 4, "name": "Выберите канал", "text": "В окне «Связь 868» выберите канал. Узлы с координатами появятся на карте." },
+          { "@type": "HowToStep", "position": 5, "name": "Пишите и отправляйте SOS", "text": "Отправьте сообщение в канал или нажмите «SOS в эфир» — сообщение с координатами уйдёт через вашу ноду." }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://gzms.ru/svyaz-868.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Нужна ли отдельная нода для «Связи 868»?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Да. Нужна нода 868 МГц и приложение Mesh868 1.1.0 или новее на том же телефоне. ГРЯЗЕМЕС не подключается к ноде сам: он берёт готовые данные у Mesh868, который держит Bluetooth-связь с нодой." }
+          },
+          {
+            "@type": "Question",
+            "name": "Это бесплатно?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Да. ГРЯЗЕМЕС и Mesh868 бесплатны, без рекламы и подписок. Ноду вы покупаете отдельно — она нужна как радиоприёмник и передатчик." }
+          },
+          {
+            "@type": "Question",
+            "name": "SOS в эфир вызывает спасателей?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Нет. Кнопка «SOS в эфир» отправляет короткое сообщение с координатами в выбранный канал по радио. Его увидят те, кто в эфире. В критической ситуации звоните 112." }
+          },
+          {
+            "@type": "Question",
+            "name": "Работает ли «Связь 868» без интернета?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Да, сообщения и координаты идут по радио между нодами. Интернет нужен только для скачивания приложений, карт и обновлений." }
+          },
+          {
+            "@type": "Question",
+            "name": "Какие сообщения показывает ГРЯЗЕМЕС?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Сообщения выбранного канала, который настроен в Mesh868. Настройки радио, ключи и личные переписки ГРЯЗЕМЕС не показывает и не меняет." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114300208', 'ym');
+    ym(114300208, 'init', { ssr: true, webvisor: true, clickmap: true, accurateTrackBounce: true, trackLinks: true });
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/114300208" style="position:absolute;left:-9999px" alt="" /></div></noscript>
+
+  <style>
+    .sv-hero { padding: clamp(2rem, 5vw, 4.2rem) 0 clamp(1.6rem, 3.5vw, 2.6rem); }
+    .sv-hero__grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .82fr); gap: clamp(1.6rem, 4vw, 3.6rem); align-items: center; }
+    .sv-title { margin: .85rem 0 0; font-family: var(--font-display); font-size: clamp(2.4rem, 5.3vw, 4.7rem); line-height: .98; letter-spacing: -.055em; font-weight: 800; }
+    .sv-title em { font-style: normal; color: var(--lime); }
+    .sv-lead { margin-top: 1.2rem; max-width: 570px; color: var(--muted); font-size: clamp(1rem, 1.45vw, 1.14rem); }
+    .sv-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+    .sv-meta { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.4rem 0 0; padding: 0; list-style: none; }
+    .sv-meta li { border: 1px solid var(--line); border-radius: 999px; padding: .35rem .72rem; color: var(--muted); font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .sv-poster { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 24px; background: var(--panel); box-shadow: 0 30px 80px rgba(0, 0, 0, .5); }
+    .sv-poster img { width: 100%; height: auto; display: block; }
+    .sv-poster::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, transparent 68%, rgba(8, 11, 6, .36)); }
+    .sv-note { margin-top: 1.4rem; padding: .95rem 1.15rem; border-left: 3px solid var(--lime); border-radius: 0 14px 14px 0; background: rgba(200, 255, 61, .07); color: var(--muted); font-size: .9rem; }
+    .sv-note strong { color: var(--ink); }
+    .sv-section { padding: clamp(2.2rem, 5vw, 4rem) 0; }
+    .sv-section--tight { padding-top: 0; }
+    .sv-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+    .sv-card { border: 1px solid var(--line); border-radius: 22px; padding: 1.35rem; background: linear-gradient(160deg, var(--panel-2), var(--panel)); }
+    .sv-card h3 { margin: .8rem 0 0; font-family: var(--font-display); font-size: 1.12rem; line-height: 1.25; letter-spacing: -.02em; font-weight: 700; }
+    .sv-card p { margin: .5rem 0 0; color: var(--muted); font-size: .89rem; }
+    .sv-card__ico { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: rgba(200, 255, 61, .12); color: var(--lime); }
+    .sv-card__ico .icon { width: 22px; height: 22px; }
+    .sv-need { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+    .sv-need article { border: 1px solid var(--line); border-radius: 20px; padding: 1.2rem; background: var(--panel); }
+    .sv-need h3 { margin: 0 0 .45rem; font-family: var(--font-display); font-size: 1rem; line-height: 1.25; font-weight: 700; }
+    .sv-need p { margin: 0; color: var(--muted); font-size: .86rem; }
+    .sv-need a, .sv-body a { color: var(--lime); text-decoration: underline; text-underline-offset: 3px; }
+    .sv-steps { display: grid; gap: .8rem; margin: 2rem 0 0; padding: 0; list-style: none; counter-reset: svstep; }
+    .sv-steps li { counter-increment: svstep; display: grid; grid-template-columns: 38px 1fr; gap: .9rem; align-items: start; border: 1px solid var(--line-soft); border-radius: 18px; padding: 1rem 1.1rem; background: rgba(255, 255, 255, .02); }
+    .sv-steps li::before { content: counter(svstep); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--lime); color: #080b06; font-family: var(--font-display); font-weight: 800; font-size: .88rem; }
+    .sv-steps strong { display: block; margin-bottom: .12rem; }
+    .sv-steps span { color: var(--muted); font-size: .88rem; }
+    .sv-body p { max-width: 760px; color: var(--muted); font-size: .95rem; }
+    .sv-body p strong { color: var(--ink); }
+    .sv-faq { margin-top: 1.4rem; }
+    .sv-final { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: 1rem; padding: clamp(1.5rem, 4vw, 2.6rem); border: 1px solid var(--line); border-radius: 26px; background: radial-gradient(900px 400px at 85% 10%, rgba(200, 255, 61, .12), transparent 60%), linear-gradient(160deg, var(--panel-2), var(--panel)); }
+    .sv-final h2 { margin: 0; font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1; letter-spacing: -.04em; font-weight: 800; }
+    .sv-final h2 em { font-style: normal; color: var(--lime); }
+    .sv-final p { max-width: 500px; margin: .7rem 0 0; color: var(--muted); font-size: .92rem; }
+    .sv-final .sv-actions { margin-top: 1.2rem; }
+    .sv-breadcrumbs { padding-top: 1.4rem; color: var(--muted); font-size: .78rem; }
+    .sv-breadcrumbs a:hover { color: var(--lime); }
+    @media (max-width: 900px) {
+      .sv-hero__grid { grid-template-columns: 1fr; }
+      .sv-poster { max-width: 460px; margin-inline: auto; }
+      .sv-grid2, .sv-need { grid-template-columns: 1fr; }
+      .sv-final { align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 18 3 21V6l6-3 6 3 6-3v15l-6 3-6-3Z"/><path d="M9 3v15M15 6v15"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h5a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M8.5 8.5a9 9 0 0 1 7 0M5 5a14 14 0 0 1 14 0M10 12a5 5 0 0 1 4 0"/><path d="M12 19h.01"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-vk" viewBox="0 0 24 24"><path d="M4 8c.6 4.9 3.2 8 7.6 8H13v-3.1c1.6.2 2.8 1.3 3.3 3.1H20c-.5-2.6-1.7-4.3-3.5-5.2 1.6-1 2.7-2.5 3.1-4.8h-3.2c-.4 1.6-1.4 2.8-2.9 3.3V6H12v6.1C9.8 10.9 8.6 8.8 8.3 6H4Z"/></symbol>
+    <symbol id="i-radio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M7.8 8.2a6 6 0 0 1 8.4 0M5 5.4a10 10 0 0 1 14 0M10 16.2a3 3 0 0 1 4 0"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12.5h5"/></symbol>
+    <symbol id="i-sos" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 9v5M12 17h.01"/></symbol>
+  </svg>
+
+  <div class="site-shell">
+    <header class="site-header" id="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="/" aria-label="ГРЯЗЕМЕС — на главную">
+          <img class="brand__mark" src="/assets/icon-192.png" alt="" width="42" height="42" />
+          <span class="brand__text"><strong>ГРЯЗЕМЕС</strong><span>GZMS.RU</span></span>
+        </a>
+        <nav class="nav" id="site-nav" aria-label="Основная навигация">
+          <a href="/#features">Возможности</a>
+          <a href="/#screens">Экраны</a>
+          <a href="/#offline">Офлайн</a>
+          <a href="/#faq">Вопросы</a>
+          <a href="/svyaz-868.html" aria-current="page">Связь 868</a>
+          <a class="nav__download" href="/downloads/griazemes-1.5.0.apk" download>Скачать APK · 11,7 МБ</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn--small btn--primary" href="/downloads/griazemes-1.5.0.apk" download>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+            Скачать APK
+          </a>
+          <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false" id="menu-toggle">
+            <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu"/></svg>
+            <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="container">
+        <nav class="sv-breadcrumbs" aria-label="Хлебные крошки">
+          <a href="/">ГРЯЗЕМЕС</a> → Связь 868
+        </nav>
+      </div>
+
+      <section class="sv-hero" aria-labelledby="sv-title">
+        <div class="container sv-hero__grid">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span> ГРЯЗЕМЕС 1.5.0 · Связь 868</p>
+            <h1 class="sv-title" id="sv-title">Связь там,<br /><em>где нет сети.</em></h1>
+            <p class="sv-lead">
+              В ГРЯЗЕМЕСЕ появилась кнопка со знаком <strong>868</strong>. Нажмите её — и на карте
+              появятся узлы вашей сети, а из окна «Связь 868» можно написать в общий канал и
+              отправить SOS по радио. Без сотовой сети и интернета.
+            </p>
+            <div class="sv-actions">
+              <a class="btn btn--primary btn--large" href="/downloads/griazemes-1.5.0.apk" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                Скачать ГРЯЗЕМЕС 1.5.0
+              </a>
+              <a class="btn btn--ghost btn--large" href="https://868mhz.ru/download/" target="_blank" rel="noopener">
+                Скачать Mesh868
+              </a>
+            </div>
+            <ul class="sv-meta" aria-label="Что понадобится">
+              <li>Android 8.0+</li>
+              <li>Mesh868 1.1.0+</li>
+              <li>нода 868 МГц</li>
+            </ul>
+            <div class="sv-note">
+              <strong>Это не мобильный интернет и не спутник.</strong> Сообщения и координаты идут по радио
+              между нодами 868 МГц. Чем выше антенна и меньше леса на пути — тем дальше слышно.
+            </div>
+          </div>
+
+          <figure class="sv-poster">
+            <img
+              src="/images/svyaz-868-poster.webp"
+              alt="Джип, квадроцикл, мотоцикл и велосипедист в зимнем лесу; над джипом лаймовые дуги радиосигнала, на переднем плане охотник, грибник и рыбак у костра"
+              width="1200"
+              height="1675"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="sv-section sv-section--tight">
+        <div class="container sv-body">
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Как это устроено</p>
+            <h2>ГРЯЗЕМЕС не лезет в настройки радио</h2>
+            <p class="section-head__lead">
+              ГРЯЗЕМЕС не подключается к ноде сам и не хранит ключи. Рядом работает приложение
+              <a href="https://868mhz.ru/download/" target="_blank" rel="noopener">Mesh868</a> (Android, 1.1.0 или новее):
+              оно держит Bluetooth-связь с нодой, хранит каналы, ключи и настройки радио. ГРЯЗЕМЕС по кнопке
+              находит Mesh868 на телефоне и берёт у него готовые данные. Получается один Bluetooth-контакт
+              с нодой на два приложения — настраивать ничего заново не нужно.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sv-section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Возможности</p>
+            <h2>Что умеет «Связь 868»</h2>
+          </div>
+          <div class="sv-grid2">
+            <article class="sv-card">
+              <span class="sv-card__ico"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg></span>
+              <h3>Узлы на карте</h3>
+              <p>В окне «В эфире» видно, кто рядом: имя, расстояние и направление, заряд, свежесть связи и число хопов. Узлы с координатами отмечаются на карте — нажмите на маркер, чтобы открыть карточку и показать ноду на карте.</p>
+            </article>
+            <article class="sv-card">
+              <span class="sv-card__ico"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
+              <h3>Сообщения канала</h3>
+              <p>В окне «Связь 868» можно выбрать канал, настроенный в Mesh868, прочитать последние сообщения и написать своё. Сообщение уходит в эфир через вашу ноду — как из обычного мессенджера, только без интернета.</p>
+            </article>
+            <article class="sv-card">
+              <span class="sv-card__ico"><svg class="icon" aria-hidden="true"><use href="#i-sos"/></svg></span>
+              <h3>SOS в эфир</h3>
+              <p>Одно нажатие — и короткое сообщение с координатами из GPS телефона или из ноды уходит в выбранный канал. Перед отправкой приложение спросит подтверждение. Это сообщение своим в эфире, а не вызов спасателей.</p>
+            </article>
+            <article class="sv-card">
+              <span class="sv-card__ico"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+              <h3>Радио остаётся в Mesh868</h3>
+              <p>Регион, пресет, мощность, ключи и список каналов ГРЯЗЕМЕС не показывает и не меняет. Он только читает сеть и отправляет текст через уже настроенную ноду. Данные остаются на телефоне и в эфире.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="sv-section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Что понадобится</p>
+            <h2>Три вещи для связи</h2>
+          </div>
+          <div class="sv-need">
+            <article>
+              <h3>ГРЯЗЕМЕС 1.5.0+</h3>
+              <p>Наш навигатор для Android 8.0 и новее. <a href="/downloads/griazemes-1.5.0.apk" download>Скачать APK</a> · 11,7 МБ.</p>
+            </article>
+            <article>
+              <h3>Mesh868 1.1.0+</h3>
+              <p>Приложение для Android, которое связывает телефон с нодой по Bluetooth и хранит настройки радио. <a href="https://868mhz.ru/download/" target="_blank" rel="noopener">Скачать с 868mhz.ru</a>.</p>
+            </article>
+            <article>
+              <h3>Нода 868 МГц</h3>
+              <p>Радиоустройство, которое передаёт сообщения и координаты. Как выбрать под задачу — <a href="https://868mhz.ru/devices/" target="_blank" rel="noopener">база нод</a>.</p>
+            </article>
+          </div>
+          <div class="sv-note">
+            <strong>Если чего-то нет.</strong> ГРЯЗЕМЕС честно скажет об этом: предложит скачать Mesh868, открыть его
+            и подключить ноду или проверить ещё раз. Без Mesh868 и подключённой ноды кнопка 868 не покажет эфир.
+          </div>
+        </div>
+      </section>
+
+      <section class="sv-section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Настройка</p>
+            <h2>Как включить «Связь 868»</h2>
+            <p class="section-head__lead">Пять шагов. Если нода и Mesh868 уже настроены — начните с третьего.</p>
+          </div>
+          <ol class="sv-steps">
+            <li>
+              <div>
+                <strong>Установите Mesh868 1.1.0 или новее</strong>
+                <span>На тот же телефон, где стоит ГРЯЗЕМЕС. Обновления Mesh868 выходят на 868mhz.ru/download/.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Подключите ноду к Mesh868 по Bluetooth</strong>
+                <span>Убедитесь, что Mesh868 видит ноду. Каналы, регион и остальные настройки радио задайте там же, как обычно.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Нажмите кнопку со знаком 868 на карте ГРЯЗЕМЕСА</strong>
+                <span>Кнопка стоит в правом столбце инструментов карты. Статусная точка подскажет состояние: зелёная — нода на связи, жёлтая — не подключена, красная — Mesh868 не найден или не отвечает.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Выберите канал</strong>
+                <span>В окне «Связь 868» появится список каналов из Mesh868. Узлы с координатами отметятся на карте, а список узлов будет под статусом.</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Пишите и отправляйте SOS</strong>
+                <span>Введите сообщение в поле «Сообщение в канал» или нажмите «SOS в эфир». Всё уходит через вашу ноду.</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="sv-section">
+        <div class="container sv-body">
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow__dot"></span> Зачем это в лесу</p>
+            <h2>Когда сотовая сеть уже не ловит</h2>
+          </div>
+          <p>
+            <strong>Колонна.</strong> В лесу и на бездорожье видно, где свои: узлы на карте и сообщения в канале
+            помогают не потеряться, даже если у всех сел мобильный интернет.
+          </p>
+          <p>
+            <strong>Охота, рыбалка, грибы.</strong> Короткие договорённости и координаты точки — без голоса и
+            без оператора. Хорошо работает там, где нет связи, но есть вторая нода или ретранслятор.
+          </p>
+          <p>
+            <strong>SOS, когда нет сотовой сети.</strong> Сообщение с координатами уходит в канал по радио —
+            его увидят те, кто в эфире. Это не замена экстренным службам: в критической ситуации звоните 112.
+          </p>
+          <p>
+            <strong>Честно о границах.</strong> Дальность зависит от рельефа, леса и высоты антенны; связь
+            работает, только если нода подключена к Mesh868, а участники — в одной сети. Bluetooth-связь
+            с нодой должна быть активна: если Android aggressively экономит батарею, разрешите Mesh868 работу
+            в фоне.
+          </p>
+        </div>
+      </section>
+
+      <section class="sv-section" id="faq">
+        <div class="container">
+          <div class="faq-grid">
+            <div class="faq-copy">
+              <p class="eyebrow"><span class="eyebrow__dot"></span> Вопросы</p>
+              <h2>Коротко о «Связи 868»</h2>
+              <p class="section-head__lead">Что нужно, как работает и чего ждать.</p>
+              <a class="text-link" href="/#faq">Все вопросы о ГРЯЗЕМЕСЕ <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="faq-list sv-faq">
+              <details open>
+                <summary>Нужна ли отдельная нода для «Связи 868»?<span class="faq-plus" aria-hidden="true"></span></summary>
+                <p>Да. Нужна нода 868 МГц и приложение Mesh868 1.1.0 или новее на том же телефоне. ГРЯЗЕМЕС не подключается к ноде сам: он берёт готовые данные у Mesh868, который держит Bluetooth-связь с нодой.</p>
+              </details>
+              <details>
+                <summary>Это бесплатно?<span class="faq-plus" aria-hidden="true"></span></summary>
+                <p>Да. ГРЯЗЕМЕС и Mesh868 бесплатны, без рекламы и подписок. Ноду вы покупаете отдельно — она нужна как радиоприёмник и передатчик.</p>
+              </details>
+              <details>
+                <summary>Работает ли «Связь 868» без интернета?<span class="faq-plus" aria-hidden="true"></span></summary>
+                <p>Да, сообщения и координаты идут по радио между нодами. Интернет нужен только для скачивания приложений, карт и обновлений.</p>
+              </details>
+              <details>
+                <summary>SOS в эфир вызывает спасателей?<span class="faq-plus" aria-hidden="true"></span></summary>
+                <p>Нет. Кнопка «SOS в эфир» отправляет короткое сообщение с координатами в выбранный канал по радио. Его увидят те, кто в эфире. В критической ситуации звоните 112.</p>
+              </details>
+              <details>
+                <summary>Какие сообщения показывает ГРЯЗЕМЕС?<span class="faq-plus" aria-hidden="true"></span></summary>
+                <p>Сообщения выбранного канала, который настроен в Mesh868. Настройки радио, ключи и личные переписки ГРЯЗЕМЕС не показывает и не меняет.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sv-section">
+        <div class="container">
+          <div class="sv-final">
+            <div>
+              <p class="eyebrow"><span class="eyebrow__dot"></span> Готово к выезду</p>
+              <h2>Офлайн-карта.<br /><em>Офлайн-связь.</em></h2>
+              <p>Установите ГРЯЗЕМЕС 1.5.0, добавьте Mesh868 и ноду — и проверьте связь там, где не ловит телефон.</p>
+              <div class="sv-actions">
+                <a class="btn btn--primary btn--large" href="/downloads/griazemes-1.5.0.apk" download>
+                  <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                  Скачать APK · 11,7 МБ
+                </a>
+                <a class="btn btn--ghost btn--large" href="https://868mhz.ru/download/" target="_blank" rel="noopener">
+                  Mesh868 на 868mhz.ru
+                </a>
+              </div>
+            </div>
+            <a class="brand" href="/" aria-label="ГРЯЗЕМЕС — на главную">
+              <img class="brand__mark" src="/assets/icon-192.png" alt="" width="64" height="64" />
+              <span class="brand__text"><strong>ГРЯЗЕМЕС</strong><span>GZMS.RU</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="ГРЯЗЕМЕС — на главную">
+            <img class="brand__mark" src="/assets/icon-192.png" alt="" width="42" height="42" />
+            <span class="brand__text"><strong>ГРЯЗЕМЕС</strong><span>GZMS.RU</span></span>
+          </a>
+          <p>Офлайн-навигатор бездорожья. Там, где нет дорог.</p>
+          <p class="footer-note">Проект студии <a href="https://egerlabs.ru/">EgerLabs</a> · Санкт-Петербург</p>
+        </div>
+        <nav class="footer-nav" aria-label="Приложение">
+          <strong>Приложение</strong>
+          <a href="/#features">Возможности</a>
+          <a href="/#screens">Экраны</a>
+          <a href="/svyaz-868.html">Связь 868</a>
+          <a href="/#download">Скачать APK</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Документы">
+          <strong>Документы</strong>
+          <a href="/privacy.html">Конфиденциальность</a>
+          <a href="/ugc.html">Правила контента</a>
+          <a href="mailto:hello@egerlabs.ru">hello@egerlabs.ru</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Связь">
+          <strong>Связь</strong>
+          <a href="https://vk.ru/griazemes" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+          <a href="https://868mhz.ru/" target="_blank" rel="noopener noreferrer">868mhz.ru</a>
+          <a href="https://egerlabs.ru/">EgerLabs.ru</a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 EgerLabs. ГРЯЗЕМЕС — офлайн-навигатор без рекламы и подписок.</span>
+        <span>Карты: © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA). Погода: wttr.in.</span>
+      </div>
+    </footer>
+  </div>
+
+  <a class="float-cta" href="/downloads/griazemes-1.5.0.apk" download id="float-cta">
+    <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+    Скачать APK <span>11,7 МБ</span>
+  </a>
+
+  <script src="/assets/site.js?v=20261118d" defer></script>
+</body>
+</html>

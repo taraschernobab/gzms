@@ -24,6 +24,20 @@
     </image:image>
   </url>
   <url>
+    <loc>https://gzms.ru/svyaz-868.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gzms.ru/images/svyaz-868-og.jpg</image:loc>
+      <image:title>Связь 868 в ГРЯЗЕМЕСЕ: узлы на карте, чат и SOS по радио</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gzms.ru/images/svyaz-868-poster.webp</image:loc>
+      <image:title>Постер «Связь 868»: колонна в зимнем лесу и лаймовые дуги радиосигнала</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://gzms.ru/privacy.html</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>yearly</changefreq>

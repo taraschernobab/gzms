@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'public');
-const pages = ['index.html', 'privacy.html', 'ugc.html', '404.html'];
+const pages = ['index.html', 'svyaz-868.html', 'privacy.html', 'ugc.html', '404.html'];
 const errors = [];
 
 for (const page of pages) {
