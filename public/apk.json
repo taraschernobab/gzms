@@ -1,13 +1,13 @@
 {
   "app": "griazemes",
   "name": "ГРЯЗЕМЕС",
-  "version": "1.4.6",
-  "versionCode": 29945208,
-  "apk": "griazemes-1.4.6.apk",
-  "size": 12275031,
-  "sha256": "d0e71a705f87906c61844d05e9a360532c8938d4bafeafec8d94287c806bf2b7",
-  "updatedAt": "2026-12-08T06:49:04.077Z",
-  "url": "https://gzms.ru/downloads/griazemes-1.4.6.apk",
-  "downloadUrl": "https://gzms.ru/downloads/griazemes-1.4.6.apk",
-  "notes": "1.4.6: устойчивый старт без вечного сплэша и карта с резервным источником тайлов (OSM), если OpenTopoMap не ответил. Плюс правила контента, жалоба и удаление данных из 1.4.5."
+  "version": "1.5.0",
+  "versionCode": 29958272,
+  "apk": "griazemes-1.5.0.apk",
+  "size": 12287253,
+  "sha256": "4dd5e56320f33737f76ccb83a3f3517fcc05c5af5ac594bd2eecbf373b67d563",
+  "updatedAt": "2026-12-17T08:34:25.924Z",
+  "url": "https://gzms.ru/downloads/griazemes-1.5.0.apk",
+  "downloadUrl": "https://gzms.ru/downloads/griazemes-1.5.0.apk",
+  "notes": "1.5.0: «Связь 868» — кнопка со знаком 868 на карте. Через приложение Mesh868 узлы и их координаты появляются на карте, из панели можно написать в канал и отправить SOS. Настройки радио, каналы и ключи остаются в Mesh868. Всё из 1.4.6 сохранено."
 }
