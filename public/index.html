@@ -33,7 +33,7 @@
   <meta name="twitter:description" content="Офлайн-карта, запись колеи, гряземетр, точки и SOS. APK для Android бесплатно." />
   <meta name="twitter:image" content="https://gzms.ru/images/og.jpg" />
 
-  <link rel="stylesheet" href="/assets/site.css?v=20261220a" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261224a" />
   <script>document.documentElement.classList.add('js');</script>
 
   <script type="application/ld+json">
@@ -435,29 +435,22 @@
               <div class="live-chart__canvas">
                 <svg
                   id="live-chart-svg"
-                  viewBox="0 0 100 36"
-                  preserveAspectRatio="none"
                   role="img"
-                  aria-label="График онлайна за последние 24 часа"
+                  aria-label="График онлайна за сегодня"
                 >
                   <defs>
                     <linearGradient id="live-fill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stop-color="#c8ff3d" stop-opacity="0.24" />
+                      <stop offset="0%" stop-color="#c8ff3d" stop-opacity="0.32" />
+                      <stop offset="55%" stop-color="#c8ff3d" stop-opacity="0.1" />
                       <stop offset="100%" stop-color="#c8ff3d" stop-opacity="0" />
                     </linearGradient>
                   </defs>
-                  <g aria-hidden="true">
-                    <line x1="0" y1="5" x2="100" y2="5" class="live-chart__grid" />
-                    <line x1="0" y1="18" x2="100" y2="18" class="live-chart__grid" />
-                    <line x1="0" y1="31" x2="100" y2="31" class="live-chart__grid" />
-                  </g>
+                  <g id="live-chart-grid" aria-hidden="true"></g>
                   <g id="live-chart-series"></g>
                 </svg>
                 <div class="live-chart__tooltip" id="live-chart-tooltip" hidden></div>
               </div>
-            </div>
-            <div class="live-chart__axis" id="live-chart-axis" aria-hidden="true">
-              <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>сейчас</span>
+              <div class="live-chart__axis" id="live-chart-axis" aria-hidden="true"></div>
             </div>
             <div class="live-chart__stats">
               <div><span>Всего за сегодня</span><strong id="live-total">—</strong></div>
@@ -623,6 +616,6 @@
     Скачать в RuStore
   </a>
 
-  <script src="/assets/site.js?v=20261118d" defer></script>
+  <script src="/assets/site.js?v=20261224a" defer></script>
 </body>
 </html>
